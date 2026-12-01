@@ -2,7 +2,7 @@
 
 SEO and AEO (answer engine optimization) specialist. I help healthcare and B2B organizations get found in Google and in AI answer engines such as ChatGPT, Perplexity, and Google AI Overviews. I have about 18 years of marketing experience, with recent work focused on technical SEO, knowledge graph and entity work, schema markup, and AI search visibility.
 
-[Website](https://welcomeplacemarketing.com/portfolio) · [LinkedIn](https://www.linkedin.com/in/victorialshepherd/) · [Email](mailto:[your-email])
+[Website](https://welcomeplacemarketing.com/portfolio) · [LinkedIn](https://www.linkedin.com/in/victorialshepherd/) · [Email](mailto:victoria@welcomeplacemarketing.com)
 
 ## Case studies
 
